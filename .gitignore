@@ -1,0 +1,27 @@
+# Dataset — nunca sube al repo
+DATASET/
+recycleai-dataset/
+PetImages/
+
+# Modelo entrenado — se genera localmente y se sube a Railway
+model/*.h5
+model/*.keras
+
+# Entorno Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Variables de entorno
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
